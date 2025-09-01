@@ -27,7 +27,7 @@ pip install pandas pytz
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/forex-backtester.git
+   git clone https://github.com/johnbdfilio000/Forex-Trading-Strategy-Backtester.git
    cd forex-backtester
    ```
 2. Install the required Python packages:
@@ -122,9 +122,3 @@ Contributions are welcome! To contribute:
 5. Open a pull request.
 
 Please include tests and documentation for any new features or changes.
-
-## License
-This project is licensed under the MIT License. See the `LICENSE` file for details.
-
-## Contact
-For questions or issues, please open an issue on GitHub or contact the maintainer at [your-email@example.com].
